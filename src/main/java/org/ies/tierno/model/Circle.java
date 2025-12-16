@@ -1,6 +1,11 @@
 package org.ies.tierno.model;
 
-public class Circle extends Shapes {
+import lombok.Data;
+
+import java.awt.*;
+
+@Data
+public class Circle extends Shape {
     public final static double PI = 3.1416d;
 
     private double radius;
@@ -17,8 +22,7 @@ public class Circle extends Shapes {
 
     @Override
     public void showInfo() {
-        System.out.println("Circulo " + color + "de radio" + radius);
+        System.out.println("Círculo " + color + " de radio " + radius);
     }
 }
-
 

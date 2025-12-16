@@ -1,9 +1,9 @@
 package org.ies.tierno.model;
 
-public class Square extends Shapes {
+public class Square extends Shape {
     private double side;
 
-    public Square(String color, double side) {
+    public Square(String color) {
         super(color);
         this.side = side;
     }
@@ -14,20 +14,11 @@ public class Square extends Shapes {
         System.out.println("Color: " + color);
         System.out.println("Area: " + side);
 
-
     }
 
     @Override
     public double area() {
         return side * side;
-    }
-
-    public double getSide() {
-        return side;
-    }
-
-    public void setSide(double side) {
-        this.side = side;
     }
 }
 
